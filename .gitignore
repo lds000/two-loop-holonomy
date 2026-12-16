@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.env*
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+.ruff_cache/
+.pytest_cache/
+lab/inputs.csv
+lab/counts.csv
+lab/frozen_predictions.txt
+.DS_Store
+Thumbs.db

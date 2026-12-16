@@ -1,0 +1,65 @@
+{
+  "common_characteristic_polynomial": "lambda*(lambda - 5)*(lambda - 3)**5*(lambda - 2)*(lambda - 1)**4*(lambda**2 - 6*lambda + 3)*(lambda**3 - 8*lambda**2 + 15*lambda - 4)*(lambda**3 - 8*lambda**2 + 15*lambda - 2)",
+  "common_power_sums": {
+    "1": "48",
+    "2": "176",
+    "3": "756",
+    "4": "3536",
+    "5": "17388",
+    "6": "88088"
+  },
+  "networks": {
+    "dihedral": {
+      "losses": {
+        "A": "1/2",
+        "B": "1",
+        "BA": "1",
+        "BAA": "1",
+        "BBA": "1/2",
+        "BABABA": "1"
+      },
+      "S": "3/2",
+      "D": "2",
+      "projective_group_order": 8,
+      "left_doubled": {
+        "trace_L_cubed": "2928",
+        "lambda_13_rounded": "4.7589179105"
+      }
+    },
+    "tetrahedral": {
+      "losses": {
+        "A": "3/4",
+        "B": "3/4",
+        "BA": "3/4",
+        "BAA": "1",
+        "BBA": "1",
+        "BABABA": "0"
+      },
+      "S": "3/2",
+      "D": "2",
+      "projective_group_order": 12,
+      "left_doubled": {
+        "trace_L_cubed": "2970",
+        "lambda_13_rounded": "4.2220885239"
+      }
+    },
+    "dense": {
+      "losses": {
+        "A": "3/5",
+        "B": "9/10",
+        "BA": "1",
+        "BAA": "9/10",
+        "BBA": "3/5",
+        "BABABA": "1"
+      },
+      "S": "3/2",
+      "D": "2",
+      "twice_cos_angle_A": "-2/5",
+      "left_doubled": {
+        "trace_L_cubed": "14724/5",
+        "lambda_13_rounded": "4.5503273099"
+      }
+    }
+  },
+  "left_doubled_lambda_13_dense_minus_tetrahedral_rounded": "0.3282387860"
+}

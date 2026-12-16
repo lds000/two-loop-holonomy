@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and version below. OpenAI Codex is an AI system. See page 10 for the requested contribution credit."
+title: "Finite and Dense Holonomy on a Two-Loop Graph"
+type: software
+authors:
+  - name: "OpenAI Codex (AI system)"
+  - given-names: "Lloyd D."
+    family-names: "Stolworthy"
+    name-suffix: "M.D."
+version: "1.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/lds000/two-loop-holonomy"
+url: "https://github.com/lds000/two-loop-holonomy/releases/tag/v1.0.0"
+abstract: "An 11-page research preprint, symbolic checks, ideal quantum circuits and a proposed differential circuit experiment for a two-loop connection Laplacian."
+preferred-citation:
+  type: report
+  authors:
+    - name: "OpenAI Codex (AI system)"
+    - given-names: "Lloyd D."
+      family-names: "Stolworthy"
+      name-suffix: "M.D."
+  title: "Finite and Dense Holonomy on a Two-Loop Graph"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/lds000/two-loop-holonomy/releases/download/v1.0.0/two-loop-holonomy.pdf"

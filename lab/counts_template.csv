@@ -1,0 +1,13 @@
+network,word,shots,failures
+finite,A,,
+finite,B,,
+finite,BA,,
+finite,BAA,,
+finite,BBA,,
+finite,BABABA,,
+dense,A,,
+dense,B,,
+dense,BA,,
+dense,BAA,,
+dense,BBA,,
+dense,BABABA,,

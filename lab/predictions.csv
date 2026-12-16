@@ -1,0 +1,13 @@
+network,word,earliest_first,ideal_bell_loss,six_state_mean_survival
+finite,A,A,0.75,0.5
+finite,B,B,0.75,0.5
+finite,BA,A B,0.75,0.5
+finite,BAA,A A B,1.0,0.3333333333
+finite,BBA,A B B,1.0,0.3333333333
+finite,BABABA,A B A B A B,0.0,1.0
+dense,A,A,0.6,0.6
+dense,B,B,0.9,0.4
+dense,BA,A B,1.0,0.3333333333
+dense,BAA,A A B,0.9,0.4
+dense,BBA,A B B,0.6,0.6
+dense,BABABA,A B A B A B,1.0,0.3333333333
